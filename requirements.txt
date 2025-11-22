@@ -1,0 +1,18 @@
+# Core dependencies for ZLock
+
+# BLE (Bluetooth Low Energy) library
+bleak>=0.21.0
+
+# Configuration and validation
+pydantic>=2.0
+pyyaml
+
+# Environment variable management
+python-dotenv
+
+# Windows API access (platform-specific)
+pywin32>=306; sys_platform == "win32"
+
+# Optional: System tray functionality
+pystray>=0.19.0
+Pillow>=9.0.0
